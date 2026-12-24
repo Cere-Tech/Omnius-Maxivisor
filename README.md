@@ -6,7 +6,7 @@
 
 **One account. Every door in the house.**
 
-Omnius Maxivisor is the account and identity layer that ties the Omnius family together: one login across Persona, Gather, Freeport, Beatstorm, Tephra, and SongSense — and, eventually, "Sign in with Omnius" for other sites and apps, the way people use Google or Facebook login today, except the identity belongs to the user and the code is open. Credits, stats, usage, payments, and user/staff/dev messaging live here as modules around a small, hardened identity core.
+Omnius Maxivisor is the account and identity layer that ties the Omnius family together: one login across Persona, Gather, Freeport, Beatstorm, Tephra, SongSense, Collab, and Vessara — and, eventually, "Sign in with Omnius" for other sites and apps, the way people use Google or Facebook login today, except the identity belongs to the user and the code is open. Credits, stats, usage, payments, and user/staff/dev messaging live here as modules around a small, hardened identity core. Payments are processor-hosted — Maxivisor never stores card numbers — and the credits ledger is append-only: internal credits only, no crypto. Maxivisor will also issue the scoped tokens for the planned Omnius Packet Protocol, the shared interconnect spec for the family (design stage).
 
 ## Cornerstones
 
@@ -18,10 +18,10 @@ Omnius Maxivisor is the account and identity layer that ties the Omnius family t
 
 ## Status
 
-Design stage. Architecture and threat model first; code second. That order is deliberate.
+Design stage. Architecture and threat model first; code second. That order is deliberate — measure twice, cut once.
 
 ## The Omnius family
 
-Maxivisor is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (people), Freeport (games), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music for AI senses), Collab (the builder's go-between), and Maxivisor (identity).
+Maxivisor is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Collab (the builder's go-between), Vessara (character-body packets), Maxivisor (identity), and [Legal](https://github.com/Cere-Tech/Omnius-Legal) (unified Terms and Privacy).
 
 MIT licensed. By CereTech.
