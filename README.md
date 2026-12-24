@@ -16,6 +16,10 @@ Omnius Maxivisor is the account and identity layer that ties the Omnius family t
 - **Flexibility** — self-hostable, provider-agnostic, exportable. Your account is yours; take it and go.
 - **Ownership** — portable identity and data export from day one. No harvesting, no lock-in, forks welcome.
 
+## Age boundaries and terms
+
+A Maxivisor account itself is general use, but Maxivisor carries the age-assurance signals the rest of Omnius relies on and never lowers another service's floor: services that generate with AI require 21+, non-generated adult material requires 18+, and general/SFW services have no Omnius age floor beyond any service-specific floor in Legal. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+
 ## Status
 
 Design stage. Architecture and threat model first; code second. That order is deliberate — measure twice, cut once.
