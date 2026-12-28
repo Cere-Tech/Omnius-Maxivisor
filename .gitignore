@@ -1,0 +1,10 @@
+# Never commit instance data or secrets.
+data/
+__pycache__/
+*.pyc
+# Release private key lives offline, outside this repo.
+release-keys/
+maxivisor-release-key.bin
+# Backup tarballs contain the instance signing key.
+maxivisor-backup-*.tar.gz
+pre-update-*.zip

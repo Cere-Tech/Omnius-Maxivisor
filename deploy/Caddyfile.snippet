@@ -1,0 +1,5 @@
+# Add to /etc/caddy/Caddyfile on OVH Virginia. Caddy gets the
+# Let's Encrypt cert automatically once DNS resolves.
+auth.omni.us.org {
+    reverse_proxy 127.0.0.1:8791
+}

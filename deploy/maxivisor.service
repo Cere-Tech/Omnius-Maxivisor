@@ -1,0 +1,33 @@
+[Unit]
+Description=Omnius Maxivisor identity core
+After=network.target
+
+[Service]
+Type=simple
+User=maxivisor
+WorkingDirectory=/srv/maxivisor
+Environment=MAXIVISOR_BIND=127.0.0.1
+Environment=MAXIVISOR_PORT=8791
+# Public address emailed links point at (verification etc.).
+# Without this, links fall back to the request Host allowlist
+# and must never be the 127.0.0.1 loopback bind address.
+Environment=MAXIVISOR_PUBLIC_URL=https://auth.omni.us.org
+# Close registration AFTER creating your account (restart to apply):
+#Environment=MAXIVISOR_ALLOW_REGISTER=0
+ExecStart=/usr/bin/python3 /srv/maxivisor/maxivisor.py
+Restart=on-failure
+RestartSec=3
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+# App dir writable so the signed remote updater can install verified
+# releases (data/ inside it holds DB + keys). Everything else on the
+# system stays read-only to this service. If you prefer manual-only
+# deploys, narrow this back to /srv/maxivisor/data and the remote
+# updater will fail safe (install refused, nothing changed).
+ReadWritePaths=/srv/maxivisor
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
